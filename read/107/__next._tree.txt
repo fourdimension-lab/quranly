@@ -1,5 +1,5 @@
 :HL["/_next/static/chunks/2c62p10z-w78p.css","style"]
-:HL["/_next/static/chunks/3eqcfknp9ioi-.css","style"]
+:HL["/_next/static/chunks/28560zjd-o5xp.css","style"]
 :HL["/_next/static/media/0b1792555a6d440e-s.p.0mbba7e7fye4a.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/1f95d4beca86b0f6-s.p.0nu0d1-zq0f7n.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/318e7a4ab76bee79-s.p.1tl90lbozpx_2.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
@@ -14,5 +14,5 @@
 :HL["/_next/static/media/fddc8784efb0488f-s.p.2115tu4m4whjv.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"surahId","t":"d","k":"107","s":[]},"h":96,"c":"$Q3"}]]
-1:[["children",{"s":"read","h":96,"c":"$Q2"}]]
-0:{"b":"oETbjXAf2oLBDM2bcrFYg","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+1:[["children",{"s":"read","h":64,"c":"$Q2"}]]
+0:{"b":"ae21X-5LZO_7-hL9JksNC","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
